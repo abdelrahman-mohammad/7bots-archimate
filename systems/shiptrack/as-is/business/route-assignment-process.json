@@ -11,5 +11,6 @@
       "locator": "/evidence/business/operations-handbook.md",
       "excerpt": "The route planner runs the route sheet every morning and assigns unassigned consignments to a vehicle."
     }
-  ]
+  ],
+  "relationships": []
 }

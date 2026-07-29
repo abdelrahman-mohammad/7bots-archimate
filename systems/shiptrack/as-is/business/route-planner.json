@@ -11,5 +11,6 @@
       "locator": "/evidence/business/operations-handbook.md",
       "excerpt": "A dispatcher owns the booking queue and a route planner owns the daily route sheet."
     }
-  ]
+  ],
+  "relationships": []
 }

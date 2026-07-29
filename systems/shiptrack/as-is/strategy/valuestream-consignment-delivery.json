@@ -11,5 +11,6 @@
       "locator": "/evidence/strategy/platform-plan-2026.md",
       "excerpt": "The flow we are protecting: a customer books a consignment, dispatch assigns it to a route, a driver scans it at each depot stop, and the customer sees a delivery confirmation."
     }
-  ]
+  ],
+  "relationships": []
 }
