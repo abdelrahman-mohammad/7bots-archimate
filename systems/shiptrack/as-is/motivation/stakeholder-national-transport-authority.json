@@ -1,0 +1,16 @@
+{
+  "id": "stakeholder-national-transport-authority",
+  "layer": "motivation",
+  "archimate_type": "Stakeholder",
+  "name": "National Transport Authority",
+  "documentation": "The National Transport Authority is the external regulator that audits ShipTrack's consignment record retention and represents its interest through audit findings.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "The National Transport Authority audit found that ShipTrack deletes consignment records after 18 months."
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "finance",
+  "layer": "business",
+  "archimate_type": "BusinessActor",
+  "name": "Finance",
+  "documentation": "Finance reviews bookings and cancels consignments that are placed on credit hold.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/interview-depot-supervisor.md",
+      "excerpt": "The dispatch desk books consignments in the morning that finance cancels by lunch, because the finance system's hold file does not land until seven."
+    }
+  ],
+  "relationships": []
+}

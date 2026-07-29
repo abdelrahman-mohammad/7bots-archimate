@@ -1,0 +1,16 @@
+{
+  "id": "consignment-booking-service",
+  "layer": "business",
+  "archimate_type": "BusinessService",
+  "name": "Consignment Booking",
+  "documentation": "A service offered to customers allowing them to book consignments.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/operations-handbook.md",
+      "excerpt": "We offer customers consignment booking and delivery tracking."
+    }
+  ],
+  "relationships": []
+}

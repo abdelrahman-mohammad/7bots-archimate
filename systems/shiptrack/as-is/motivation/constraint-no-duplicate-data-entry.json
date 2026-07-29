@@ -1,0 +1,16 @@
+{
+  "id": "constraint-no-duplicate-data-entry",
+  "layer": "motivation",
+  "archimate_type": "Constraint",
+  "name": "No Duplicate Dispatcher Data Entry",
+  "documentation": "Any solution to the retention gap must not require dispatchers to enter the same data twice, limiting how the change can be implemented.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "Whatever we do must not make dispatchers enter the same data twice."
+    }
+  ],
+  "relationships": []
+}

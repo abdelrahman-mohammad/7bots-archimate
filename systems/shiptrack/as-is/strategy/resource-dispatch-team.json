@@ -1,0 +1,16 @@
+{
+  "id": "resource-dispatch-team",
+  "layer": "strategy",
+  "archimate_type": "Resource",
+  "name": "Dispatch Team",
+  "documentation": "The dispatch team is a human resource the organization depends on to assign consignments to routes.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/strategy/platform-plan-2026.md",
+      "excerpt": "We depend on the ShipTrack platform, the dispatch team, and the depot scanner fleet."
+    }
+  ],
+  "relationships": []
+}

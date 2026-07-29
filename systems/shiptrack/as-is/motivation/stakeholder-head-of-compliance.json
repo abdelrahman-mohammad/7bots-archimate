@@ -1,0 +1,16 @@
+{
+  "id": "stakeholder-head-of-compliance",
+  "layer": "motivation",
+  "archimate_type": "Stakeholder",
+  "name": "Head of Compliance",
+  "documentation": "The Head of Compliance authored the memo raising the consignment record retention issue and represents the compliance function's interest in the architecture.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "From: Head of Compliance"
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "route-planner",
+  "layer": "business",
+  "archimate_type": "BusinessRole",
+  "name": "Route Planner",
+  "documentation": "The route planner owns the daily route sheet and assigns consignments to vehicles.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/operations-handbook.md",
+      "excerpt": "A dispatcher owns the booking queue and a route planner owns the daily route sheet."
+    }
+  ],
+  "relationships": []
+}

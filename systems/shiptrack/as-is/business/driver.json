@@ -1,0 +1,16 @@
+{
+  "id": "driver",
+  "layer": "business",
+  "archimate_type": "BusinessActor",
+  "name": "Driver",
+  "documentation": "The driver performs delivery duties and manually records depot stop times on paper when a scanner has no signal.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/interview-depot-supervisor.md",
+      "excerpt": "If a scanner has no signal the driver writes the time on paper and we key it in later."
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "resource-depot-scanner-fleet",
+  "layer": "strategy",
+  "archimate_type": "Resource",
+  "name": "Depot Scanner Fleet",
+  "documentation": "The depot scanner fleet is a physical asset the organization depends on to scan consignments at each depot stop.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/strategy/platform-plan-2026.md",
+      "excerpt": "We depend on the ShipTrack platform, the dispatch team, and the depot scanner fleet."
+    }
+  ],
+  "relationships": []
+}
