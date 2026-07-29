@@ -1,0 +1,15 @@
+{
+  "id": "consignment-tracking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationService",
+  "name": "Consignment Tracking Service",
+  "documentation": "The exposed behavior of retrieving scan event history for a given consignment, as implemented by the read_tracking endpoint handler.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/tracking-service/app.py:8",
+      "excerpt": "def read_tracking(consignment_id):"
+    }
+  ]
+}

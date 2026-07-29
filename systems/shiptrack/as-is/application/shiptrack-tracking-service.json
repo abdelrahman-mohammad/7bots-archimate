@@ -1,0 +1,15 @@
+{
+  "id": "shiptrack-tracking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationComponent",
+  "name": "ShipTrack Tracking Service",
+  "documentation": "A FastAPI application component that exposes consignment tracking data for the ShipTrack system.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/tracking-service/app.py:4",
+      "excerpt": "app = FastAPI(title=\"ShipTrack Tracking Service\")"
+    }
+  ]
+}

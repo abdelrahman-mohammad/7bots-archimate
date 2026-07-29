@@ -1,0 +1,15 @@
+{
+  "id": "shiptrack-booking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationComponent",
+  "name": "ShipTrack Booking Service",
+  "documentation": "A FastAPI application component that handles creation of consignments for the ShipTrack system.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/booking-service/app.py:4",
+      "excerpt": "app = FastAPI(title=\"ShipTrack Booking Service\")"
+    }
+  ]
+}

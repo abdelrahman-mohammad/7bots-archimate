@@ -1,0 +1,15 @@
+{
+  "id": "consignment-tracking-interface",
+  "layer": "application",
+  "archimate_type": "ApplicationInterface",
+  "name": "Consignment Tracking Interface",
+  "documentation": "The HTTP GET endpoint through which the Tracking Service exposes scan event history for a consignment.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/tracking-service/app.py:7",
+      "excerpt": "@app.get(\"/consignments/{consignment_id}/tracking\")"
+    }
+  ]
+}

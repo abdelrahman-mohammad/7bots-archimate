@@ -1,0 +1,15 @@
+{
+  "id": "consignment-booking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationService",
+  "name": "Consignment Booking Service",
+  "documentation": "The exposed behavior of creating a consignment for a customer, including a credit hold check, as implemented by the create_consignment endpoint handler.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/booking-service/app.py:8",
+      "excerpt": "def create_consignment(customer_id):"
+    }
+  ]
+}

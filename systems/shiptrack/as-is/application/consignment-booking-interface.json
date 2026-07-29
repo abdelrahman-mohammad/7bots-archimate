@@ -1,0 +1,15 @@
+{
+  "id": "consignment-booking-interface",
+  "layer": "application",
+  "archimate_type": "ApplicationInterface",
+  "name": "Consignment Booking Interface",
+  "documentation": "The HTTP POST endpoint through which the Booking Service accepts requests to create a new consignment.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/booking-service/app.py:7",
+      "excerpt": "@app.post(\"/consignments\")"
+    }
+  ]
+}
