@@ -1,0 +1,16 @@
+{
+  "id": "scan-event-data-object",
+  "layer": "application",
+  "archimate_type": "DataObject",
+  "name": "Scan Event",
+  "documentation": "Data structure representing a depot scan recorded against a consignment at a point in time.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/schema.sql:15",
+      "excerpt": "CREATE TABLE scan_event ("
+    }
+  ],
+  "relationships": []
+}

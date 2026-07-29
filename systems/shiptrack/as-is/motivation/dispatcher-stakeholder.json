@@ -1,0 +1,16 @@
+{
+  "id": "dispatcher-stakeholder",
+  "layer": "motivation",
+  "archimate_type": "Stakeholder",
+  "name": "Dispatchers",
+  "documentation": "Dispatchers are called out as a stakeholder group whose data-entry workload must not increase as a result of any retention remediation.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "Whatever we do must not make dispatchers enter the same data twice."
+    }
+  ],
+  "relationships": []
+}

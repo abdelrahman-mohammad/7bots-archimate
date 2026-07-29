@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessActor",
   "name": "Driver",
-  "documentation": "The driver performs delivery duties and manually records depot stop times on paper when a scanner has no signal.",
+  "documentation": "The person who records depot stop times on paper when a scanner has no signal, for later keying into ShipTrack.",
   "confidence": "observed",
   "evidence": [
     {

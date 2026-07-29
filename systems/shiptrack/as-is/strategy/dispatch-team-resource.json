@@ -1,9 +1,9 @@
 {
-  "id": "resource-dispatch-team",
+  "id": "dispatch-team-resource",
   "layer": "strategy",
   "archimate_type": "Resource",
-  "name": "Dispatch Team",
-  "documentation": "The dispatch team is a human resource the organization depends on to assign consignments to routes.",
+  "name": "Dispatch team",
+  "documentation": "The dispatch team is called out as an asset the consignment tracking flow depends on, alongside the ShipTrack platform and depot scanner fleet.",
   "confidence": "inferred",
   "evidence": [
     {

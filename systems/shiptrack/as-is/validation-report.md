@@ -1,11 +1,11 @@
 # Validation report
 
-23 elements
+35 elements
 
-- motivation: 8
-- strategy: 6
-- business: 9
-- application: 0
-- technology: 0
+- motivation: 9
+- strategy: 5
+- business: 8
+- application: 7
+- technology: 6
 
 No violations found.

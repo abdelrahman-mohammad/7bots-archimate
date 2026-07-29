@@ -1,10 +1,10 @@
 {
-  "id": "stakeholder-board",
+  "id": "board-stakeholder",
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "Board",
-  "documentation": "The board sets the target of passing the next audit with no findings, representing its interest in regulatory compliance.",
-  "confidence": "inferred",
+  "documentation": "The board has set a target of passing the next regulatory audit with no findings, showing its interest in ShipTrack's compliance posture.",
+  "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",

@@ -1,0 +1,16 @@
+{
+  "id": "consignment-tracking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationService",
+  "name": "Consignment Tracking",
+  "documentation": "Exposed behavior that returns the scan-event history for a given consignment.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/tracking-service/app.py:7",
+      "excerpt": "@app.get(\"/consignments/{consignment_id}/tracking\")"
+    }
+  ],
+  "relationships": []
+}

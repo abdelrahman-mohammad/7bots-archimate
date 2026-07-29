@@ -1,9 +1,9 @@
 {
-  "id": "goal-pass-audit-no-findings-2027",
+  "id": "pass-audit-goal",
   "layer": "motivation",
   "archimate_type": "Goal",
-  "name": "Pass Next Audit With No Findings",
-  "documentation": "The board's desired end state is to pass the next regulatory audit with no findings by December 2027.",
+  "name": "Pass next audit with no findings",
+  "documentation": "The board wants ShipTrack's record retention remediation to result in a clean audit outcome by December 2027.",
   "confidence": "observed",
   "evidence": [
     {

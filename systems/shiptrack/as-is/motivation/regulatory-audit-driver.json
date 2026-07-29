@@ -1,9 +1,9 @@
 {
-  "id": "stakeholder-national-transport-authority",
+  "id": "regulatory-audit-driver",
   "layer": "motivation",
-  "archimate_type": "Stakeholder",
-  "name": "National Transport Authority",
-  "documentation": "The National Transport Authority is the external regulator that audits ShipTrack's consignment record retention and represents its interest through audit findings.",
+  "archimate_type": "Driver",
+  "name": "Regulatory audit",
+  "documentation": "The recurring National Transport Authority audit is the external condition motivating ShipTrack's stakeholders to change its record retention practices.",
   "confidence": "inferred",
   "evidence": [
     {

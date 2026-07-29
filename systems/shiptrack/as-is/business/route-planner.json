@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessRole",
   "name": "Route Planner",
-  "documentation": "The route planner owns the daily route sheet and assigns consignments to vehicles.",
+  "documentation": "The responsibility for owning the daily route sheet and assigning consignments to vehicles.",
   "confidence": "observed",
   "evidence": [
     {

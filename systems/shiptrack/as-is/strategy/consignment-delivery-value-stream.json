@@ -1,10 +1,10 @@
 {
-  "id": "valuestream-consignment-delivery",
+  "id": "consignment-delivery-value-stream",
   "layer": "strategy",
   "archimate_type": "ValueStream",
-  "name": "Consignment Delivery Flow",
-  "documentation": "The end-to-end sequence of activities from booking a consignment through route assignment, depot scanning, to delivery confirmation that creates the result the customer values.",
-  "confidence": "observed",
+  "name": "Consignment booking to delivery confirmation",
+  "documentation": "The end-to-end sequence from a customer booking a consignment through dispatch, driver scans at depot stops, to delivery confirmation is the flow the business is protecting during migration.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

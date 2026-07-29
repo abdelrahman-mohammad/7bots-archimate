@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessRole",
   "name": "Dispatcher",
-  "documentation": "The dispatcher is responsible for owning and working the booking queue.",
+  "documentation": "The responsibility for owning and working the booking queue in ShipTrack.",
   "confidence": "observed",
   "evidence": [
     {
