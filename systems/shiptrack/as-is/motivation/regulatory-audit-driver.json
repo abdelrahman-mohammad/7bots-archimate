@@ -1,9 +1,9 @@
 {
-  "id": "driver-nta-audit",
+  "id": "regulatory-audit-driver",
   "layer": "motivation",
   "archimate_type": "Driver",
-  "name": "National Transport Authority audit",
-  "documentation": "The regulatory audit by the National Transport Authority is the external condition that motivates ShipTrack's organization to change its record retention practices.",
+  "name": "Regulatory audit",
+  "documentation": "The recurring National Transport Authority audit is the external condition motivating ShipTrack's stakeholders to change its record retention practices.",
   "confidence": "inferred",
   "evidence": [
     {

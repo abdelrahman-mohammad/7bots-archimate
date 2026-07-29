@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Customer",
-  "documentation": "Data structure representing a customer, including their credit hold status, stored in the ShipTrack consignment database.",
+  "documentation": "Data structure representing a ShipTrack customer, including their credit-hold status.",
   "confidence": "observed",
   "evidence": [
     {

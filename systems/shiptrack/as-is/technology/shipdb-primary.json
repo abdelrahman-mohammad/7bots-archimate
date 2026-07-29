@@ -1,15 +1,15 @@
 {
-  "id": "shipdb-primary-node",
+  "id": "shipdb-primary",
   "layer": "technology",
   "archimate_type": "Node",
-  "name": "ShipDB Primary",
-  "documentation": "An AWS EC2 instance (m5.large) that serves as the PostgreSQL primary database server for ShipTrack.",
+  "name": "shipdb-primary",
+  "documentation": "EC2 instance (m5.large) that hosts the PostgreSQL primary database used by ShipTrack.",
   "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",
-      "locator": "/evidence/infra/main.tf:1",
-      "excerpt": "resource \"aws_instance\" \"shipdb_primary\" {"
+      "locator": "/evidence/infra/main.tf:5",
+      "excerpt": "    Name = \"shipdb-primary\""
     },
     {
       "source_type": "document",

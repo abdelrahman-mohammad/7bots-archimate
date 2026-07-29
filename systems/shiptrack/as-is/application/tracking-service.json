@@ -2,8 +2,8 @@
   "id": "tracking-service",
   "layer": "application",
   "archimate_type": "ApplicationComponent",
-  "name": "Tracking Service",
-  "documentation": "Application component that exposes an API for reading scan event tracking history for a consignment.",
+  "name": "ShipTrack Tracking Service",
+  "documentation": "Application component that exposes the tracking API used to retrieve scan-event history for a consignment.",
   "confidence": "observed",
   "evidence": [
     {
@@ -21,6 +21,17 @@
           "source_type": "document",
           "locator": "/evidence/integration/integrations.md",
           "excerpt": "The tracking service writes scan events to the consignment database, and a nightly job copies them to the scan archive bucket."
+        }
+      ]
+    },
+    {
+      "target_id": "booking-service",
+      "type": "Serving",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/integration/booking-api.yaml",
+          "excerpt": "Proxied to tracking-service."
         }
       ]
     }

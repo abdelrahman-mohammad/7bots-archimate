@@ -1,10 +1,10 @@
 {
-  "id": "courseofaction-cloud-migration",
+  "id": "cloud-migration-course-of-action",
   "layer": "strategy",
   "archimate_type": "CourseOfAction",
-  "name": "Migrate ShipTrack to managed cloud",
-  "documentation": "The plan is to move ShipTrack from self-hosted servers to a managed cloud environment across 2026 and 2027.",
-  "confidence": "observed",
+  "name": "Move ShipTrack to managed cloud",
+  "documentation": "Vantage Freight plans to relocate ShipTrack from its own servers to a managed cloud environment over 2026 and 2027.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

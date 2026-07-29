@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessActor",
   "name": "Dispatch Team",
-  "documentation": "The dispatch team is the organizational unit based at the Rotterdam depot that books consignments each morning, sometimes before finance has applied a credit hold.",
+  "documentation": "The team based at the Rotterdam depot that books consignments in ShipTrack each morning.",
   "confidence": "observed",
   "evidence": [
     {

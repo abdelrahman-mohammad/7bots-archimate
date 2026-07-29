@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Scan Event",
-  "documentation": "Data structure representing a depot scan event recorded against a consignment, stored in the ShipTrack consignment database.",
+  "documentation": "Data structure representing a depot scan recorded against a consignment at a point in time.",
   "confidence": "observed",
   "evidence": [
     {

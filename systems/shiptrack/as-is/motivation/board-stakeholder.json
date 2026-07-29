@@ -1,9 +1,9 @@
 {
-  "id": "goal-pass-next-audit",
+  "id": "board-stakeholder",
   "layer": "motivation",
-  "archimate_type": "Goal",
-  "name": "Pass next audit with no findings",
-  "documentation": "The board's desired end state is to pass the next National Transport Authority audit with no findings by December 2027.",
+  "archimate_type": "Stakeholder",
+  "name": "Board",
+  "documentation": "The board has set a target of passing the next regulatory audit with no findings, showing its interest in ShipTrack's compliance posture.",
   "confidence": "observed",
   "evidence": [
     {

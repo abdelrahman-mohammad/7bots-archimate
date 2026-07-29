@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Consignment",
-  "documentation": "Data structure representing a consignment booked by a customer, including its status, stored in the ShipTrack consignment database.",
+  "documentation": "Data structure representing a shipment booked by a customer, tracked through its status lifecycle.",
   "confidence": "observed",
   "evidence": [
     {

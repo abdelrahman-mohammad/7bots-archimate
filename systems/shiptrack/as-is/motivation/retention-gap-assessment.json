@@ -1,10 +1,10 @@
 {
-  "id": "assessment-retention-gap",
+  "id": "retention-gap-assessment",
   "layer": "motivation",
   "archimate_type": "Assessment",
-  "name": "Consignment record retention gap",
-  "documentation": "An analysis of ShipTrack's current state found that consignment records are deleted after 18 months, short of the seven-year regulatory requirement.",
-  "confidence": "inferred",
+  "name": "Retention gap finding",
+  "documentation": "The audit's analysis found that ShipTrack currently deletes consignment records after 18 months, short of the required retention period.",
+  "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",

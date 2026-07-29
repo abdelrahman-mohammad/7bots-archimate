@@ -2,8 +2,8 @@
   "id": "booking-service",
   "layer": "application",
   "archimate_type": "ApplicationComponent",
-  "name": "Booking Service",
-  "documentation": "Application component that exposes an API for creating consignments and checking customer credit hold status.",
+  "name": "ShipTrack Booking Service",
+  "documentation": "Application component that exposes the booking API used to create new consignments for ShipTrack customers.",
   "confidence": "observed",
   "evidence": [
     {

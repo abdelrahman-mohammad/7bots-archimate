@@ -2,14 +2,14 @@
   "id": "scan-archive-bucket",
   "layer": "technology",
   "archimate_type": "Node",
-  "name": "Scan Archive Bucket",
-  "documentation": "An AWS S3 bucket that stores archived consignment scan events for ShipTrack.",
+  "name": "vantage-shiptrack-scan-archive",
+  "documentation": "S3 bucket that stores archived consignment scan events for ShipTrack.",
   "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",
-      "locator": "/evidence/infra/main.tf:19",
-      "excerpt": "resource \"aws_s3_bucket\" \"scan_archive\" {"
+      "locator": "/evidence/infra/main.tf:20",
+      "excerpt": "  bucket = \"vantage-shiptrack-scan-archive\""
     }
   ],
   "relationships": []

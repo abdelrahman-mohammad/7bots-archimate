@@ -2,8 +2,8 @@
   "id": "consignment-booking-service",
   "layer": "application",
   "archimate_type": "ApplicationService",
-  "name": "Consignment Booking Service",
-  "documentation": "Exposed application behavior for creating a new consignment for a customer, subject to a credit hold check.",
+  "name": "Consignment Booking",
+  "documentation": "Exposed behavior that allows a customer's consignment to be booked, subject to a credit-hold check.",
   "confidence": "inferred",
   "evidence": [
     {

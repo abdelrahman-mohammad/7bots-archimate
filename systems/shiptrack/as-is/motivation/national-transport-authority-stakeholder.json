@@ -1,10 +1,10 @@
 {
-  "id": "stakeholder-national-transport-authority",
+  "id": "national-transport-authority-stakeholder",
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "National Transport Authority",
-  "documentation": "The National Transport Authority is the external regulatory body that audits ShipTrack's consignment record retention practices.",
-  "confidence": "observed",
+  "documentation": "The National Transport Authority is the external regulator that audited ShipTrack's consignment record retention practices.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

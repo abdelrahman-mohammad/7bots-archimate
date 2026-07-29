@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessProcess",
   "name": "Consignment Booking",
-  "documentation": "The process by which a dispatcher opens the booking queue in ShipTrack, checks the customer is not on credit hold, and receives a consignment number.",
+  "documentation": "The sequence in which a dispatcher opens the booking queue, checks credit hold status, and ShipTrack returns a consignment number.",
   "confidence": "observed",
   "evidence": [
     {

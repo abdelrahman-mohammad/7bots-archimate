@@ -1,9 +1,9 @@
 {
-  "id": "requirement-seven-year-retention",
+  "id": "seven-year-retention-requirement",
   "layer": "motivation",
   "archimate_type": "Requirement",
   "name": "Seven-year consignment record retention",
-  "documentation": "The applicable regulation requires that consignment records be retained for seven years, a property that ShipTrack must satisfy.",
+  "documentation": "ShipTrack must retain consignment records for seven years to comply with the regulation cited in the compliance memo.",
   "confidence": "observed",
   "evidence": [
     {
