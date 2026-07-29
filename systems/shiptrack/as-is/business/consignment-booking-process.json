@@ -1,0 +1,15 @@
+{
+  "id": "consignment-booking-process",
+  "layer": "business",
+  "archimate_type": "BusinessProcess",
+  "name": "Booking a Consignment",
+  "documentation": "The process by which a dispatcher opens the booking queue, checks credit hold status, and obtains a consignment number from ShipTrack.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/operations-handbook.md",
+      "excerpt": "The dispatcher opens the booking queue in ShipTrack."
+    }
+  ]
+}

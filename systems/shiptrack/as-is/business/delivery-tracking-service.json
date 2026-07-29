@@ -1,0 +1,15 @@
+{
+  "id": "delivery-tracking-service",
+  "layer": "business",
+  "archimate_type": "BusinessService",
+  "name": "Delivery Tracking",
+  "documentation": "A service offered to customers allowing them to track deliveries.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/operations-handbook.md",
+      "excerpt": "We offer customers consignment booking and delivery tracking."
+    }
+  ]
+}

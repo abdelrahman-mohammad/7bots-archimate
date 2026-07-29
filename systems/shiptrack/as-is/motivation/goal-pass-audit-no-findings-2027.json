@@ -1,0 +1,15 @@
+{
+  "id": "goal-pass-audit-no-findings-2027",
+  "layer": "motivation",
+  "archimate_type": "Goal",
+  "name": "Pass Next Audit With No Findings",
+  "documentation": "The board's desired end state is to pass the next regulatory audit with no findings by December 2027.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "The board's target is to pass the next audit with no findings, by December 2027."
+    }
+  ]
+}

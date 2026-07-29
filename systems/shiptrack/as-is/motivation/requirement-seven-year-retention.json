@@ -1,0 +1,15 @@
+{
+  "id": "requirement-seven-year-retention",
+  "layer": "motivation",
+  "archimate_type": "Requirement",
+  "name": "Retain Consignment Records for Seven Years",
+  "documentation": "ShipTrack must retain consignment records for seven years to satisfy the retention regulation, in place of its current 18-month deletion policy.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "The regulation requires seven years."
+    }
+  ]
+}

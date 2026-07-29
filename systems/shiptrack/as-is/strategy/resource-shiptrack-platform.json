@@ -1,0 +1,15 @@
+{
+  "id": "resource-shiptrack-platform",
+  "layer": "strategy",
+  "archimate_type": "Resource",
+  "name": "ShipTrack Platform",
+  "documentation": "ShipTrack is the platform asset that has delivered consignment tracking, run on the organization's own servers since 2009.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/strategy/platform-plan-2026.md",
+      "excerpt": "It is delivered by ShipTrack, a platform we have run on our own servers since 2009."
+    }
+  ]
+}

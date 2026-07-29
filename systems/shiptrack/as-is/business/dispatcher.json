@@ -1,0 +1,15 @@
+{
+  "id": "dispatcher",
+  "layer": "business",
+  "archimate_type": "BusinessRole",
+  "name": "Dispatcher",
+  "documentation": "The dispatcher is responsible for owning and working the booking queue.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/operations-handbook.md",
+      "excerpt": "A dispatcher owns the booking queue and a route planner owns the daily route sheet."
+    }
+  ]
+}
