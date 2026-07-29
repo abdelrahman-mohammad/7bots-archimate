@@ -2,8 +2,8 @@
   "id": "delivery-tracking-service",
   "layer": "business",
   "archimate_type": "BusinessService",
-  "name": "Delivery Tracking",
-  "documentation": "A service offered to customers allowing them to track deliveries.",
+  "name": "Delivery Tracking Service",
+  "documentation": "The business service offered to customers for tracking the delivery of their consignment.",
   "confidence": "observed",
   "evidence": [
     {

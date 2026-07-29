@@ -1,0 +1,16 @@
+{
+  "id": "consignment-booking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationService",
+  "name": "Consignment Booking Service",
+  "documentation": "Exposed application behavior for creating a new consignment for a customer, subject to a credit hold check.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/booking-service/app.py:7",
+      "excerpt": "@app.post(\"/consignments\")"
+    }
+  ],
+  "relationships": []
+}

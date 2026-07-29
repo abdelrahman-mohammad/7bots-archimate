@@ -3,8 +3,8 @@
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "National Transport Authority",
-  "documentation": "The National Transport Authority is the external regulator that audits ShipTrack's consignment record retention and represents its interest through audit findings.",
-  "confidence": "inferred",
+  "documentation": "The National Transport Authority is the external regulatory body that audits ShipTrack's consignment record retention practices.",
+  "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",

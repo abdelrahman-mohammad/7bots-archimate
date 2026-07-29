@@ -1,0 +1,16 @@
+{
+  "id": "nginx",
+  "layer": "technology",
+  "archimate_type": "SystemSoftware",
+  "name": "nginx",
+  "documentation": "The nginx web server software deployed on the ShipTrack App 01 node, fronting the booking-service and tracking-service applications.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/infra/main.tf:15",
+      "excerpt": "Role = \"nginx fronting booking-service and tracking-service\""
+    }
+  ],
+  "relationships": []
+}

@@ -2,8 +2,8 @@
   "id": "resource-depot-scanner-fleet",
   "layer": "strategy",
   "archimate_type": "Resource",
-  "name": "Depot Scanner Fleet",
-  "documentation": "The depot scanner fleet is a physical asset the organization depends on to scan consignments at each depot stop.",
+  "name": "Depot scanner fleet",
+  "documentation": "The depot scanner fleet is an asset the business depends on to run its consignment tracking capability.",
   "confidence": "inferred",
   "evidence": [
     {

@@ -1,0 +1,21 @@
+{
+  "id": "shiptrack-app-01-node",
+  "layer": "technology",
+  "archimate_type": "Node",
+  "name": "ShipTrack App 01",
+  "documentation": "An AWS EC2 instance (t3.medium) that hosts the nginx server fronting the booking and tracking services for ShipTrack.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/infra/main.tf:10",
+      "excerpt": "resource \"aws_instance\" \"shiptrack_app_01\" {"
+    },
+    {
+      "source_type": "document",
+      "locator": "/evidence/infra/cmdb-export.csv:3",
+      "excerpt": "SRV-0210,SHIPTRACK APP 01,Server,nginx fronting the booking and tracking services"
+    }
+  ],
+  "relationships": []
+}

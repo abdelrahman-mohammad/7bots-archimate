@@ -1,0 +1,28 @@
+{
+  "id": "tracking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationComponent",
+  "name": "Tracking Service",
+  "documentation": "Application component that exposes an API for reading scan event tracking history for a consignment.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/tracking-service/app.py:4",
+      "excerpt": "app = FastAPI(title=\"ShipTrack Tracking Service\")"
+    }
+  ],
+  "relationships": [
+    {
+      "target_id": "postgresql-12",
+      "type": "Flow",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/integration/integrations.md",
+          "excerpt": "The tracking service writes scan events to the consignment database, and a nightly job copies them to the scan archive bucket."
+        }
+      ]
+    }
+  ]
+}

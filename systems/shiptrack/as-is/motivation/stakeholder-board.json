@@ -3,8 +3,8 @@
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "Board",
-  "documentation": "The board sets the target of passing the next audit with no findings, representing its interest in regulatory compliance.",
-  "confidence": "inferred",
+  "documentation": "The board sets the organizational target of passing the next audit with no findings, representing governance interest in the architecture's compliance outcome.",
+  "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",

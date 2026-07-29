@@ -1,0 +1,16 @@
+{
+  "id": "scan-event-data-object",
+  "layer": "application",
+  "archimate_type": "DataObject",
+  "name": "Scan Event",
+  "documentation": "Data structure representing a depot scan event recorded against a consignment, stored in the ShipTrack consignment database.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/schema.sql:15",
+      "excerpt": "CREATE TABLE scan_event ("
+    }
+  ],
+  "relationships": []
+}

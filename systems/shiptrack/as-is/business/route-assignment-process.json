@@ -2,8 +2,8 @@
   "id": "route-assignment-process",
   "layer": "business",
   "archimate_type": "BusinessProcess",
-  "name": "Assigning a Route",
-  "documentation": "The daily process where the route planner runs the route sheet and assigns unassigned consignments to a vehicle.",
+  "name": "Route Assignment",
+  "documentation": "The daily process in which the route planner runs the route sheet and assigns unassigned consignments to a vehicle.",
   "confidence": "observed",
   "evidence": [
     {

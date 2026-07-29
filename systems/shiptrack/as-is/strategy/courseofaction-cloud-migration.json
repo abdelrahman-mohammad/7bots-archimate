@@ -1,9 +1,9 @@
 {
-  "id": "courseofaction-migrate-to-managed-cloud",
+  "id": "courseofaction-cloud-migration",
   "layer": "strategy",
   "archimate_type": "CourseOfAction",
-  "name": "Migrate ShipTrack to Managed Cloud",
-  "documentation": "The organization's plan is to move ShipTrack from its own servers to a managed cloud environment across 2026 and 2027.",
+  "name": "Migrate ShipTrack to managed cloud",
+  "documentation": "The plan is to move ShipTrack from self-hosted servers to a managed cloud environment across 2026 and 2027.",
   "confidence": "observed",
   "evidence": [
     {

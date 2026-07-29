@@ -1,0 +1,16 @@
+{
+  "id": "consignment-data-object",
+  "layer": "application",
+  "archimate_type": "DataObject",
+  "name": "Consignment",
+  "documentation": "Data structure representing a consignment booked by a customer, including its status, stored in the ShipTrack consignment database.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/schema.sql:9",
+      "excerpt": "CREATE TABLE consignment ("
+    }
+  ],
+  "relationships": []
+}

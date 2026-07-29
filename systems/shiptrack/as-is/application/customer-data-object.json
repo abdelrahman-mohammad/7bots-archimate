@@ -1,0 +1,16 @@
+{
+  "id": "customer-data-object",
+  "layer": "application",
+  "archimate_type": "DataObject",
+  "name": "Customer",
+  "documentation": "Data structure representing a customer, including their credit hold status, stored in the ShipTrack consignment database.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/schema.sql:3",
+      "excerpt": "CREATE TABLE customer ("
+    }
+  ],
+  "relationships": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "postgresql-12",
+  "layer": "technology",
+  "archimate_type": "SystemSoftware",
+  "name": "PostgreSQL 12",
+  "documentation": "The PostgreSQL 12 database engine running as the primary database for ShipTrack, deployed on the ShipDB Primary node.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/infra/main.tf:6",
+      "excerpt": "Role = \"PostgreSQL 12 primary for ShipTrack\""
+    }
+  ],
+  "relationships": []
+}

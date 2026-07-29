@@ -3,13 +3,18 @@
   "layer": "business",
   "archimate_type": "BusinessActor",
   "name": "Dispatch Team",
-  "documentation": "The dispatch team is based at the Rotterdam depot and carries out booking and dispatch activities.",
+  "documentation": "The dispatch team is the organizational unit based at the Rotterdam depot that books consignments each morning, sometimes before finance has applied a credit hold.",
   "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",
       "locator": "/evidence/business/operations-handbook.md",
       "excerpt": "The dispatch team works out of the Rotterdam depot."
+    },
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/interview-depot-supervisor.md",
+      "excerpt": "The dispatch desk books consignments in the morning that finance cancels by lunch, because the finance system's hold file does not land until seven."
     }
   ],
   "relationships": []

@@ -1,0 +1,16 @@
+{
+  "id": "stakeholder-dispatchers",
+  "layer": "motivation",
+  "archimate_type": "Stakeholder",
+  "name": "Dispatchers",
+  "documentation": "Dispatchers are the staff whose workload interest is explicitly protected in the memo's constraint that they must not be made to enter the same data twice.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "Whatever we do must not make dispatchers enter the same data twice."
+    }
+  ],
+  "relationships": []
+}

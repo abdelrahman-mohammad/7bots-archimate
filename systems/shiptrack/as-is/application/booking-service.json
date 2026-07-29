@@ -1,0 +1,16 @@
+{
+  "id": "booking-service",
+  "layer": "application",
+  "archimate_type": "ApplicationComponent",
+  "name": "Booking Service",
+  "documentation": "Application component that exposes an API for creating consignments and checking customer credit hold status.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/code/booking-service/app.py:4",
+      "excerpt": "app = FastAPI(title=\"ShipTrack Booking Service\")"
+    }
+  ],
+  "relationships": []
+}
