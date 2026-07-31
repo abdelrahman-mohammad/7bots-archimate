@@ -2,8 +2,8 @@
   "id": "consignment-booking-service",
   "layer": "application",
   "archimate_type": "ApplicationService",
-  "name": "Consignment Booking",
-  "documentation": "Exposed behavior that allows a customer's consignment to be booked, subject to a credit-hold check.",
+  "name": "Consignment Booking Service",
+  "documentation": "Exposed behavior that allows a consumer to create a new consignment for a customer, subject to a credit hold check.",
   "confidence": "inferred",
   "evidence": [
     {
@@ -12,5 +12,17 @@
       "excerpt": "@app.post(\"/consignments\")"
     }
   ],
-  "relationships": []
+  "relationships": [
+    {
+      "target_id": "booking-a-consignment",
+      "type": "Serving",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/business/operations-handbook.md",
+          "excerpt": "The dispatcher opens the booking queue in ShipTrack."
+        }
+      ]
+    }
+  ]
 }

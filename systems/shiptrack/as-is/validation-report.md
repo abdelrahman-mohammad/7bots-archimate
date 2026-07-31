@@ -2,8 +2,8 @@
 
 35 elements
 
-- motivation: 9
-- strategy: 5
+- motivation: 8
+- strategy: 6
 - business: 8
 - application: 7
 - technology: 6

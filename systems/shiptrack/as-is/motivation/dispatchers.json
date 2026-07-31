@@ -1,9 +1,9 @@
 {
-  "id": "no-double-entry-constraint",
+  "id": "dispatchers",
   "layer": "motivation",
-  "archimate_type": "Constraint",
-  "name": "No duplicate data entry for dispatchers",
-  "documentation": "Any remediation of ShipTrack's retention gap is limited by the requirement that dispatchers must not have to enter the same data twice.",
+  "archimate_type": "Stakeholder",
+  "name": "Dispatchers",
+  "documentation": "Dispatchers are the stakeholders whose data-entry workload must not increase as a result of the retention fix.",
   "confidence": "observed",
   "evidence": [
     {

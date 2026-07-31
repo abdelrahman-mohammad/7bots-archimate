@@ -1,10 +1,10 @@
 {
-  "id": "dispatch-team-resource",
+  "id": "shiptrack-platform",
   "layer": "strategy",
   "archimate_type": "Resource",
-  "name": "Dispatch team",
-  "documentation": "The dispatch team is called out as an asset the consignment tracking flow depends on, alongside the ShipTrack platform and depot scanner fleet.",
-  "confidence": "inferred",
+  "name": "ShipTrack platform",
+  "documentation": "The ShipTrack platform is an asset the business depends on to deliver the consignment tracking capability.",
+  "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",

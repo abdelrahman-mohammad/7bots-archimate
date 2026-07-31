@@ -3,7 +3,7 @@
   "layer": "technology",
   "archimate_type": "SystemSoftware",
   "name": "nginx",
-  "documentation": "nginx web server system software fronting the booking-service and tracking-service applications on shiptrack-app-01.",
+  "documentation": "nginx web server running on shiptrack-app-01, fronting the booking-service and tracking-service applications.",
   "confidence": "observed",
   "evidence": [
     {
@@ -17,5 +17,28 @@
       "excerpt": "SRV-0210,SHIPTRACK APP 01,Server,nginx fronting the booking and tracking services"
     }
   ],
-  "relationships": []
+  "relationships": [
+    {
+      "target_id": "booking-service",
+      "type": "Serving",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/infra/main.tf",
+          "excerpt": "    Role = \"nginx fronting booking-service and tracking-service\""
+        }
+      ]
+    },
+    {
+      "target_id": "tracking-service",
+      "type": "Serving",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/infra/main.tf",
+          "excerpt": "    Role = \"nginx fronting booking-service and tracking-service\""
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "layer": "technology",
   "archimate_type": "SystemSoftware",
   "name": "PostgreSQL 12",
-  "documentation": "PostgreSQL 12 database system software running as the primary database for ShipTrack.",
+  "documentation": "PostgreSQL 12 database engine running as the primary database for ShipTrack.",
   "confidence": "observed",
   "evidence": [
     {

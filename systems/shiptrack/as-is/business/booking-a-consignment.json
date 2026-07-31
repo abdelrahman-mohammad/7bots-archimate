@@ -1,9 +1,9 @@
 {
-  "id": "consignment-booking-process",
+  "id": "booking-a-consignment",
   "layer": "business",
   "archimate_type": "BusinessProcess",
-  "name": "Consignment Booking",
-  "documentation": "The sequence in which a dispatcher opens the booking queue, checks credit hold status, and ShipTrack returns a consignment number.",
+  "name": "Booking a Consignment",
+  "documentation": "The sequence of behavior in which the dispatcher opens the booking queue in ShipTrack, checks the customer is not on credit hold, and receives a consignment number.",
   "confidence": "observed",
   "evidence": [
     {
@@ -20,6 +20,11 @@
       "source_type": "document",
       "locator": "/evidence/business/operations-handbook.md",
       "excerpt": "ShipTrack returns a consignment number."
+    },
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/interview-depot-supervisor.md",
+      "excerpt": "The dispatch desk books consignments in the morning that finance cancels by lunch, because the finance system's hold file does not land until seven."
     }
   ],
   "relationships": []

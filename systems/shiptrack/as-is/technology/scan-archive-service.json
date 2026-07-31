@@ -1,0 +1,16 @@
+{
+  "id": "scan-archive-service",
+  "layer": "technology",
+  "archimate_type": "TechnologyService",
+  "name": "Nightly scan archive job",
+  "documentation": "Scheduled job that copies consignment scan events to the archive bucket for ShipTrack.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/infra/cmdb-export.csv:5",
+      "excerpt": "SVC-0007,Nightly scan archive job,Service,Copies scan events to the archive bucket"
+    }
+  ],
+  "relationships": []
+}

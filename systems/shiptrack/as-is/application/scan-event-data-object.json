@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Scan Event",
-  "documentation": "Data structure representing a depot scan recorded against a consignment at a point in time.",
+  "documentation": "Data structured to hold depot scan events for a consignment, including depot code and scan timestamp, read by the Tracking Service.",
   "confidence": "observed",
   "evidence": [
     {

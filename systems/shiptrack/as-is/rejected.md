@@ -9,6 +9,7 @@
 - Finance (as a BusinessActor/BusinessRole): The interview excerpt "the finance system's hold file does not land until seven" describes a finance *system*, and it is unclear whether "finance" cancelling consignments refers to a business actor/role or an automated application behavior. Not grounded clearly enough as a distinct Business layer element.
 - Credit Hold Management (as a BusinessFunction): No excerpt describes credit hold checking as a standalone collection of business behavior distinct from the step already captured within the Consignment Booking process.
 - Scanner/scanning behavior (as a BusinessProcess or BusinessFunction): "The scanners upload at each depot stop" describes automated technology behavior, not a business layer element.
+- Depot Supervisor (as a BusinessRole/BusinessActor): the document is titled "Interview transcript: depot supervisor, Rotterdam" but the interviewee only describes other actors' work (dispatch desk, finance, scanners/drivers); no excerpt states a distinct responsibility performed by the depot supervisor, so no element was created.
 
 # Rejected Application elements
 
@@ -25,3 +26,8 @@
 
 - ShipTrack platform as Resource: rejected — ShipTrack is the system under architecture itself (the subject of this exercise), not an external strategy asset it depends on, so modeling it as its own Resource would be circular.
 - Managed cloud environment as a Strategy/Technology element: rejected — "a managed cloud environment" (platform-plan-2026.md) describes a target hosting environment, which is a Technology-layer concept outside the Motivation/Strategy scope of this extraction.
+
+# Rejected relationships (valid elements, no permitted Serving/Flow/Realization type)
+
+- shiptrack-app-01-node -> customer-data-object: /evidence/integration/integrations.md says "A cron job on shiptrack-app-01 loads it into the customer table." Both elements exist, but per the archimate-metamodel skill's relationships.md, Node -> DataObject only permits Access or Association, none of which is Serving, Flow, or Realization, so no relationship was added.
+- scan-event-data-object -> scan-archive-bucket: /evidence/integration/integrations.md says "a nightly job copies them to the scan archive bucket." Both elements exist, but per the archimate-metamodel skill's relationships.md, DataObject -> Node only permits Association, not Serving, Flow, or Realization, so no relationship was added.
