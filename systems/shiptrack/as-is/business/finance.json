@@ -1,0 +1,16 @@
+{
+  "id": "finance",
+  "layer": "business",
+  "archimate_type": "BusinessRole",
+  "name": "Finance",
+  "documentation": "Finance is the responsibility for reviewing bookings against credit hold status and cancelling those that fail the check, distinct from the finance system that supplies the hold file.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/business/interview-depot-supervisor.md",
+      "excerpt": "Credit hold. The dispatch desk books consignments in the morning that finance cancels by lunch, because the finance system's hold file does not land until seven."
+    }
+  ],
+  "relationships": []
+}

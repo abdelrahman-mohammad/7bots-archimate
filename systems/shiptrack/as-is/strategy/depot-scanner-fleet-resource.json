@@ -1,10 +1,10 @@
 {
-  "id": "shiptrack-platform",
+  "id": "depot-scanner-fleet-resource",
   "layer": "strategy",
   "archimate_type": "Resource",
-  "name": "ShipTrack platform",
-  "documentation": "The ShipTrack platform is an asset the business depends on to deliver the consignment tracking capability.",
-  "confidence": "observed",
+  "name": "Depot Scanner Fleet",
+  "documentation": "The depot scanner fleet is a physical asset the business depends on to scan consignments at each depot stop.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

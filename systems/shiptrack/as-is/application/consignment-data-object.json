@@ -3,8 +3,8 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Consignment",
-  "documentation": "Data structured to hold consignment records, including the owning customer and current status, created by the Booking Service and referenced by the Tracking Service.",
-  "confidence": "observed",
+  "documentation": "Structured data representing a consignment booked by a customer, including its status, as stored in the ShipTrack database.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

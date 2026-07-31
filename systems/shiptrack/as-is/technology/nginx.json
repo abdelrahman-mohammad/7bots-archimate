@@ -3,42 +3,14 @@
   "layer": "technology",
   "archimate_type": "SystemSoftware",
   "name": "nginx",
-  "documentation": "nginx web server running on shiptrack-app-01, fronting the booking-service and tracking-service applications.",
+  "documentation": "nginx web server software running on shiptrack-app-01, fronting the booking-service and tracking-service applications.",
   "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",
       "locator": "/evidence/infra/main.tf:15",
-      "excerpt": "    Role = \"nginx fronting booking-service and tracking-service\""
-    },
-    {
-      "source_type": "document",
-      "locator": "/evidence/infra/cmdb-export.csv:3",
-      "excerpt": "SRV-0210,SHIPTRACK APP 01,Server,nginx fronting the booking and tracking services"
+      "excerpt": "Role = \"nginx fronting booking-service and tracking-service\""
     }
   ],
-  "relationships": [
-    {
-      "target_id": "booking-service",
-      "type": "Serving",
-      "evidence": [
-        {
-          "source_type": "document",
-          "locator": "/evidence/infra/main.tf",
-          "excerpt": "    Role = \"nginx fronting booking-service and tracking-service\""
-        }
-      ]
-    },
-    {
-      "target_id": "tracking-service",
-      "type": "Serving",
-      "evidence": [
-        {
-          "source_type": "document",
-          "locator": "/evidence/infra/main.tf",
-          "excerpt": "    Role = \"nginx fronting booking-service and tracking-service\""
-        }
-      ]
-    }
-  ]
+  "relationships": []
 }

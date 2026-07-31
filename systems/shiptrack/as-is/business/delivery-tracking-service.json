@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessService",
   "name": "Delivery Tracking",
-  "documentation": "The service offered to customers to track the delivery of their consignment.",
+  "documentation": "A business service offered to customers that allows them to track the delivery of their consignments.",
   "confidence": "observed",
   "evidence": [
     {

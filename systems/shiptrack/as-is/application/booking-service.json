@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "ApplicationComponent",
   "name": "Booking Service",
-  "documentation": "The ShipTrack Booking Service is a FastAPI application that handles creation of consignments, including checking customer credit hold status.",
+  "documentation": "The ShipTrack application component that handles consignment booking, including credit hold checks and consignment creation.",
   "confidence": "observed",
   "evidence": [
     {

@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "ApplicationComponent",
   "name": "Tracking Service",
-  "documentation": "The ShipTrack Tracking Service is a FastAPI application that exposes consignment scan-event tracking data.",
+  "documentation": "The ShipTrack application component that exposes scan event tracking history for consignments.",
   "confidence": "observed",
   "evidence": [
     {
@@ -12,5 +12,28 @@
       "excerpt": "app = FastAPI(title=\"ShipTrack Tracking Service\")"
     }
   ],
-  "relationships": []
+  "relationships": [
+    {
+      "target_id": "booking-service",
+      "type": "Serving",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/integration/booking-api.yaml",
+          "excerpt": "Proxied to tracking-service."
+        }
+      ]
+    },
+    {
+      "target_id": "postgresql-12",
+      "type": "Flow",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/integration/integrations.md",
+          "excerpt": "The tracking service writes scan events to the consignment database"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "nightly-scan-archive-job",
+  "layer": "technology",
+  "archimate_type": "TechnologyService",
+  "name": "Nightly scan archive job",
+  "documentation": "A scheduled technology service that copies consignment scan events to the archive bucket each night.",
+  "confidence": "inferred",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/infra/cmdb-export.csv:5",
+      "excerpt": "SVC-0007,Nightly scan archive job,Service,Copies scan events to the archive bucket"
+    }
+  ],
+  "relationships": [
+    {
+      "target_id": "scan-archive-bucket",
+      "type": "Flow",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/integration/integrations.md",
+          "excerpt": "a nightly job copies them to the scan archive bucket."
+        }
+      ]
+    }
+  ]
+}

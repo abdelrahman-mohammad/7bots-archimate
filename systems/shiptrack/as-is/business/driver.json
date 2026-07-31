@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessActor",
   "name": "Driver",
-  "documentation": "The driver operates the vehicle and records the scan time on paper when a scanner has no signal, for later manual entry.",
+  "documentation": "The driver performs delivery stops and manually records timestamps on paper when the scanner has no signal, keying the data in later.",
   "confidence": "observed",
   "evidence": [
     {

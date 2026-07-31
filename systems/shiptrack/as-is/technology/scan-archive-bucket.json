@@ -3,13 +3,13 @@
   "layer": "technology",
   "archimate_type": "Node",
   "name": "vantage-shiptrack-scan-archive",
-  "documentation": "S3 bucket resource that stores archived consignment scan events for ShipTrack.",
-  "confidence": "observed",
+  "documentation": "An S3 bucket that stores archived consignment scan events for ShipTrack.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",
       "locator": "/evidence/infra/main.tf:20",
-      "excerpt": "  bucket = \"vantage-shiptrack-scan-archive\""
+      "excerpt": "bucket = \"vantage-shiptrack-scan-archive\""
     }
   ],
   "relationships": []

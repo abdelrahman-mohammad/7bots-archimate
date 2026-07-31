@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessActor",
   "name": "Dispatch Team",
-  "documentation": "The dispatch team is the organizational unit that works out of the Rotterdam depot and performs the booking and routing work.",
+  "documentation": "The dispatch team is the organizational unit based at the Rotterdam depot that performs booking and dispatch operations.",
   "confidence": "observed",
   "evidence": [
     {

@@ -6,10 +6,13 @@
 
 # Rejected Business elements
 
-- Finance (as a BusinessActor/BusinessRole): The interview excerpt "the finance system's hold file does not land until seven" describes a finance *system*, and it is unclear whether "finance" cancelling consignments refers to a business actor/role or an automated application behavior. Not grounded clearly enough as a distinct Business layer element.
 - Credit Hold Management (as a BusinessFunction): No excerpt describes credit hold checking as a standalone collection of business behavior distinct from the step already captured within the Consignment Booking process.
 - Scanner/scanning behavior (as a BusinessProcess or BusinessFunction): "The scanners upload at each depot stop" describes automated technology behavior, not a business layer element.
 - Depot Supervisor (as a BusinessRole/BusinessActor): the document is titled "Interview transcript: depot supervisor, Rotterdam" but the interviewee only describes other actors' work (dispatch desk, finance, scanners/drivers); no excerpt states a distinct responsibility performed by the depot supervisor, so no element was created.
+- Dispatch Desk (as a separate BusinessActor/BusinessRole from "Dispatch Team"/"Dispatcher"): the interview's "the dispatch desk books consignments" cannot be distinguished from the already-modeled Dispatch Team/Dispatcher, so no separate element was created to avoid an unsupported duplicate.
+- Finance System Hold File (as a BusinessObject/BusinessService): "the finance system's hold file does not land until seven" refers to an application-layer artifact/system behavior (the finance system), not a business-layer element, so it was excluded from this extraction.
+
+Note: on review, "Finance" (the department that "cancels by lunch") was judged sufficiently distinct from "the finance system" to ground a BusinessRole — see /systems/shiptrack/as-is/business/finance.json, evidenced by "The dispatch desk books consignments in the morning that finance cancels by lunch, because the finance system's hold file does not land until seven." (/evidence/business/interview-depot-supervisor.md).
 
 # Rejected Application elements
 
@@ -20,11 +23,14 @@
 
 # Rejected Technology elements
 
-- Depot scanner fleet (CMDB row DEV-0031, "Depot scanner fleet, Handheld device, Used for consignment scanning"): rejected because neither cmdb-export.csv nor main.tf ties this device to ShipTrack specifically (no mention of ShipTrack, the archive bucket, or shiptrack-app-01/shipdb-primary), so it cannot be grounded as a ShipTrack technology element.
+- Depot scanner fleet (CMDB row DEV-0031, "Depot scanner fleet, Handheld device, Used for consignment scanning"): rejected because neither cmdb-export.csv nor main.tf ties this device to ShipTrack specifically (no mention of ShipTrack, the archive bucket, or shiptrack-app-01/shipdb-primary), so it cannot be grounded as a ShipTrack technology element. (A depot-scanner-fleet.json was mistakenly written during a later extraction pass and has been retracted in place to match this decision.)
+- Scan event Artifact (data written/read by the nightly scan archive job): rejected — no excerpt in cmdb-export.csv or main.tf describes a specific artifact/file format or schema, only that the job "Copies scan events to the archive bucket" (cmdb-export.csv:5), which is insufficient to ground a distinct Artifact element.
+- booking-service / tracking-service as Technology-layer elements: rejected — main.tf:15 names them only as targets that nginx fronts ("nginx fronting booking-service and tracking-service"); they are application-layer services, not Technology-layer elements, so they are out of scope for this extraction (the technology-layer element that fronts them, nginx, is captured separately).
+- Depot scanner fleet (re-checked in a later pass): confirmed rejection stands — /evidence/infra/cmdb-export.csv:4 ("DEV-0031,Depot scanner fleet,Handheld device,Used for consignment scanning") still contains no mention of ShipTrack, shiptrack-app-01, shipdb-primary, or the scan archive bucket, so it cannot be tied to this system specifically; a depot-scanner-fleet.json was again mistakenly created and has been emptied in place.
 
 # Rejected Strategy elements
 
-- ShipTrack platform as Resource: rejected — ShipTrack is the system under architecture itself (the subject of this exercise), not an external strategy asset it depends on, so modeling it as its own Resource would be circular.
+- ShipTrack platform as Resource: rejected — ShipTrack is the system under architecture itself (the subject of this exercise), not an external strategy asset it depends on, so modeling it as its own Resource would be circular. (A shiptrack-platform-resource.json was again mistakenly written during this extraction pass and has been retracted in place to match this decision.)
 - Managed cloud environment as a Strategy/Technology element: rejected — "a managed cloud environment" (platform-plan-2026.md) describes a target hosting environment, which is a Technology-layer concept outside the Motivation/Strategy scope of this extraction.
 
 # Rejected relationships (valid elements, no permitted Serving/Flow/Realization type)

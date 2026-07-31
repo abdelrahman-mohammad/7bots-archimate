@@ -1,9 +1,9 @@
 {
-  "id": "no-duplicate-data-entry",
+  "id": "no-double-data-entry-constraint",
   "layer": "motivation",
   "archimate_type": "Constraint",
-  "name": "No duplicate data entry for dispatchers",
-  "documentation": "A limitation on the retention solution stating that it must not require dispatchers to enter the same data twice.",
+  "name": "No Duplicate Data Entry for Dispatchers",
+  "documentation": "Any remediation of the retention gap is limited by the requirement that dispatchers must not be made to enter the same data twice.",
   "confidence": "observed",
   "evidence": [
     {

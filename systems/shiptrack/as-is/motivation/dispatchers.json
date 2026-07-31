@@ -3,8 +3,8 @@
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "Dispatchers",
-  "documentation": "Dispatchers are the stakeholders whose data-entry workload must not increase as a result of the retention fix.",
-  "confidence": "observed",
+  "documentation": "Dispatchers are the operational stakeholders whose data-entry workload must not increase as a result of any retention remediation.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

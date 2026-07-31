@@ -3,7 +3,7 @@
   "layer": "application",
   "archimate_type": "ApplicationService",
   "name": "Consignment Tracking Service",
-  "documentation": "Exposed behavior that allows a consumer to retrieve the scan-event tracking history of a consignment.",
+  "documentation": "An application service, exposed via the GET /consignments/{consignment_id}/tracking endpoint, that returns the scan event history for a consignment.",
   "confidence": "inferred",
   "evidence": [
     {

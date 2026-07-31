@@ -3,8 +3,8 @@
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "Head of Compliance",
-  "documentation": "The Head of Compliance authored the memo raising the consignment record retention issue and represents compliance interests.",
-  "confidence": "observed",
+  "documentation": "The Head of Compliance authored the memo on consignment record retention and represents the compliance function's interest in the architecture.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",
