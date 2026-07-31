@@ -3,8 +3,8 @@
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "Board",
-  "documentation": "The board is the stakeholder that sets the target of passing the next audit with no findings by December 2027.",
-  "confidence": "observed",
+  "documentation": "The board is the governing stakeholder that has set the target of passing the next audit with no findings.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

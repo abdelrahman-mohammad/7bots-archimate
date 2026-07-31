@@ -3,8 +3,8 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Scan Event",
-  "documentation": "Data structured to hold depot scan events for a consignment, including depot code and scan timestamp, read by the Tracking Service.",
-  "confidence": "observed",
+  "documentation": "Structured data representing a depot scan of a consignment, including the depot code and scan timestamp, as stored in the ShipTrack database.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

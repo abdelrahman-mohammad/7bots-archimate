@@ -1,9 +1,9 @@
 {
-  "id": "seven-year-retention-regulation",
+  "id": "retention-regulation-driver",
   "layer": "motivation",
   "archimate_type": "Driver",
-  "name": "Seven-year retention regulation",
-  "documentation": "An external regulatory condition that requires consignment records to be kept for seven years, motivating changes to ShipTrack's retention practices.",
+  "name": "Consignment Record Retention Regulation",
+  "documentation": "An external regulatory condition requiring seven years of consignment record retention motivates ShipTrack to change its current data retention practice.",
   "confidence": "observed",
   "evidence": [
     {

@@ -1,8 +1,8 @@
 {
-  "id": "pass-audit-with-no-findings",
+  "id": "pass-audit-goal",
   "layer": "motivation",
   "archimate_type": "Goal",
-  "name": "Pass next audit with no findings",
+  "name": "Pass Next Audit With No Findings",
   "documentation": "The board's desired end state is to pass the next regulatory audit with no findings by December 2027.",
   "confidence": "observed",
   "evidence": [

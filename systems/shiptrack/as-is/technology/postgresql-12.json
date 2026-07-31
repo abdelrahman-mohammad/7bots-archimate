@@ -3,18 +3,13 @@
   "layer": "technology",
   "archimate_type": "SystemSoftware",
   "name": "PostgreSQL 12",
-  "documentation": "PostgreSQL 12 database engine running as the primary database for ShipTrack.",
+  "documentation": "PostgreSQL 12 database software running as the primary database for ShipTrack on the shipdb-primary node.",
   "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",
       "locator": "/evidence/infra/main.tf:6",
-      "excerpt": "    Role = \"PostgreSQL 12 primary for ShipTrack\""
-    },
-    {
-      "source_type": "document",
-      "locator": "/evidence/infra/cmdb-export.csv:2",
-      "excerpt": "SRV-0142,SHIPDB PRIMARY,Server,PostgreSQL 12 database for ShipTrack"
+      "excerpt": "Role = \"PostgreSQL 12 primary for ShipTrack\""
     }
   ],
   "relationships": []

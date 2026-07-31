@@ -3,18 +3,13 @@
   "layer": "business",
   "archimate_type": "BusinessRole",
   "name": "Dispatcher",
-  "documentation": "The dispatcher is responsible for owning and working the booking queue, including opening it in ShipTrack and checking customers for credit hold before booking a consignment.",
+  "documentation": "The dispatcher is responsible for owning the booking queue and booking consignments in ShipTrack, including checking customer credit hold status.",
   "confidence": "observed",
   "evidence": [
     {
       "source_type": "document",
       "locator": "/evidence/business/operations-handbook.md",
       "excerpt": "A dispatcher owns the booking queue and a route planner owns the daily route sheet."
-    },
-    {
-      "source_type": "document",
-      "locator": "/evidence/business/operations-handbook.md",
-      "excerpt": "The dispatcher opens the booking queue in ShipTrack."
     }
   ],
   "relationships": []

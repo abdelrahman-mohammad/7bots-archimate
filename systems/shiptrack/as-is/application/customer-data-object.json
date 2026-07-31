@@ -3,8 +3,8 @@
   "layer": "application",
   "archimate_type": "DataObject",
   "name": "Customer",
-  "documentation": "Data structured to hold customer records, including name and credit hold status, used by the Booking Service.",
-  "confidence": "observed",
+  "documentation": "Structured data representing a customer, including their credit hold status, as stored in the ShipTrack database.",
+  "confidence": "inferred",
   "evidence": [
     {
       "source_type": "document",

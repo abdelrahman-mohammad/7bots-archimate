@@ -3,7 +3,7 @@
   "layer": "business",
   "archimate_type": "BusinessProcess",
   "name": "Assigning a Route",
-  "documentation": "The sequence of behavior in which the route planner runs the route sheet every morning and assigns unassigned consignments to a vehicle.",
+  "documentation": "The process, run every morning by the route planner, of assigning unassigned consignments to a vehicle via the route sheet.",
   "confidence": "observed",
   "evidence": [
     {
