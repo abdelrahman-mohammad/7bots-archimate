@@ -1,9 +1,9 @@
 {
-  "id": "head-of-compliance-stakeholder",
+  "id": "head-of-compliance",
   "layer": "motivation",
   "archimate_type": "Stakeholder",
   "name": "Head of Compliance",
-  "documentation": "The Head of Compliance authored the memo on consignment record retention and represents the compliance function's interest in ShipTrack's data retention practices.",
+  "documentation": "The Head of Compliance authored the memo raising the consignment record retention issue and represents compliance interests.",
   "confidence": "observed",
   "evidence": [
     {

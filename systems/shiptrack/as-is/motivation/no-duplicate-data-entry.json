@@ -1,9 +1,9 @@
 {
-  "id": "dispatcher-stakeholder",
+  "id": "no-duplicate-data-entry",
   "layer": "motivation",
-  "archimate_type": "Stakeholder",
-  "name": "Dispatchers",
-  "documentation": "Dispatchers are called out as a stakeholder group whose data-entry workload must not increase as a result of any retention remediation.",
+  "archimate_type": "Constraint",
+  "name": "No duplicate data entry for dispatchers",
+  "documentation": "A limitation on the retention solution stating that it must not require dispatchers to enter the same data twice.",
   "confidence": "observed",
   "evidence": [
     {

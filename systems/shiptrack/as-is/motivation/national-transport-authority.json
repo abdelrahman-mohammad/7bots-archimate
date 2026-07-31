@@ -1,9 +1,9 @@
 {
-  "id": "retention-gap-assessment",
+  "id": "national-transport-authority",
   "layer": "motivation",
-  "archimate_type": "Assessment",
-  "name": "Retention gap finding",
-  "documentation": "The audit's analysis found that ShipTrack currently deletes consignment records after 18 months, short of the required retention period.",
+  "archimate_type": "Stakeholder",
+  "name": "National Transport Authority",
+  "documentation": "The National Transport Authority is an external regulator that audits ShipTrack's compliance with consignment record retention rules.",
   "confidence": "observed",
   "evidence": [
     {

@@ -1,9 +1,9 @@
 {
-  "id": "consignment-tracking-capability",
+  "id": "consignment-tracking",
   "layer": "strategy",
   "archimate_type": "Capability",
   "name": "Consignment tracking",
-  "documentation": "Consignment tracking is the core ability the business relies on, and it is delivered by the ShipTrack platform.",
+  "documentation": "The core ability the business runs on, delivered by the ShipTrack platform, to track consignments through the delivery process.",
   "confidence": "observed",
   "evidence": [
     {

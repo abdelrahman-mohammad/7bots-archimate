@@ -2,8 +2,8 @@
   "id": "consignment-tracking-service",
   "layer": "application",
   "archimate_type": "ApplicationService",
-  "name": "Consignment Tracking",
-  "documentation": "Exposed behavior that returns the scan-event history for a given consignment.",
+  "name": "Consignment Tracking Service",
+  "documentation": "Exposed behavior that allows a consumer to retrieve the scan-event tracking history of a consignment.",
   "confidence": "inferred",
   "evidence": [
     {

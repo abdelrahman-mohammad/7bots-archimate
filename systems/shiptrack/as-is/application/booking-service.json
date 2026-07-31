@@ -2,8 +2,8 @@
   "id": "booking-service",
   "layer": "application",
   "archimate_type": "ApplicationComponent",
-  "name": "ShipTrack Booking Service",
-  "documentation": "Application component that exposes the booking API used to create new consignments for ShipTrack customers.",
+  "name": "Booking Service",
+  "documentation": "The ShipTrack Booking Service is a FastAPI application that handles creation of consignments, including checking customer credit hold status.",
   "confidence": "observed",
   "evidence": [
     {

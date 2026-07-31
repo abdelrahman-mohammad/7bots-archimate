@@ -1,9 +1,9 @@
 {
-  "id": "shipdb-primary",
+  "id": "shipdb-primary-node",
   "layer": "technology",
   "archimate_type": "Node",
   "name": "shipdb-primary",
-  "documentation": "EC2 instance (m5.large) that hosts the PostgreSQL primary database used by ShipTrack.",
+  "documentation": "EC2 instance (m5.large) that hosts the PostgreSQL primary database for ShipTrack.",
   "confidence": "observed",
   "evidence": [
     {
@@ -17,5 +17,17 @@
       "excerpt": "SRV-0142,SHIPDB PRIMARY,Server,PostgreSQL 12 database for ShipTrack"
     }
   ],
-  "relationships": []
+  "relationships": [
+    {
+      "target_id": "booking-service",
+      "type": "Serving",
+      "evidence": [
+        {
+          "source_type": "document",
+          "locator": "/evidence/code/booking-service/config.ini",
+          "excerpt": "host = shipdb-primary.vantage.internal"
+        }
+      ]
+    }
+  ]
 }

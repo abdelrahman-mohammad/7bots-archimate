@@ -1,0 +1,16 @@
+{
+  "id": "audit-finding-18-month-deletion",
+  "layer": "motivation",
+  "archimate_type": "Assessment",
+  "name": "Audit finding: 18-month deletion",
+  "documentation": "The result of the National Transport Authority's analysis, finding that ShipTrack deletes consignment records after only 18 months against a required seven years.",
+  "confidence": "observed",
+  "evidence": [
+    {
+      "source_type": "document",
+      "locator": "/evidence/motivation/compliance-memo.md",
+      "excerpt": "The National Transport Authority audit found that ShipTrack deletes consignment records after 18 months."
+    }
+  ],
+  "relationships": []
+}

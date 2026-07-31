@@ -2,8 +2,8 @@
   "id": "consignment-booking-service",
   "layer": "business",
   "archimate_type": "BusinessService",
-  "name": "Consignment Booking Service",
-  "documentation": "The service offered to customers to book a consignment.",
+  "name": "Consignment Booking",
+  "documentation": "The service offered to customers to book a consignment for shipment.",
   "confidence": "observed",
   "evidence": [
     {
